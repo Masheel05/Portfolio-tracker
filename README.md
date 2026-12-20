@@ -1,5 +1,7 @@
 # Portfolio Tracker API
 
+![CI](https://github.com/Masheel05/Portfolio-tracker/actions/workflows/ci.yml/badge.svg)
+
 A REST API for tracking investment portfolios. Record buy and sell trades, set market prices, and get back each holding's average cost, market value, unrealized and realized profit/loss, and portfolio weight.
 
 Built with **Python, FastAPI, and SQLite**, with automated tests run on every push by **GitHub Actions**.
